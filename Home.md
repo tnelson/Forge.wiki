@@ -1,5 +1,3 @@
-# Forge Documentation
-
 ## Table of Contents
  - [Installation](#installation)
  - [Sigs](#sigs)
@@ -149,7 +147,7 @@ To run the trace, you simply add the trace to end of the run keyword as shown be
 run<|myTrace|> { ... }
 ```
 
-For more information, see the [Trace Documentation](./traces.md)
+For more information, see the [[Trace Documentation|Traces]]
 
 ## Constants
 Forge has a few constants that it provides:
@@ -238,6 +236,8 @@ run <pred> for myAtomWorld
 check <pred> for myAtomWorld
 ```
 See the [run](#running-your-spec) section for more information on how to write run and check statements.
+
+See the [[Instance Documentation|Instances]] for more information about writing instances.
 
 ## Testing your Spec
 
