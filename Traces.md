@@ -1,7 +1,3 @@
-# Trace Documentation
-
-This document supplements the [Basic Documentation](./basicForgeDocumentation.md) with additional information about states/transitions/traces.
-
 The examples here assume a sig like:
 ```alloy
 sig MyState {
@@ -96,7 +92,7 @@ Traces are implemented using bounds-based symmetry breaking.
 This enables traces with many states by effectively hardcoding the transition relation, and also allows non-linear time traces.
 For example, tree-like traces can be made declared `trace<|...|> MyTrace: tree {}`.
 
-See the [Instance Documentation](./instances.md#strategies) for more strategy options, but some relevant options are:
+See the [[Instance Documentation|Instances#strategies]] for more strategy options, but some relevant options are:
 - `plinear` : the default option, which enables linear traces of varying lengths
 - `linear` : linear traces of an exact length (the upper bound on the number of states)
 - `default` : use this to define your own transition relation
