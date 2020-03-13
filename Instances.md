@@ -1,5 +1,3 @@
-# Instance Documentation
-
 ## Instances
 
 The types of problems that Forge creates and solves consist of 3 mathematical objects:
