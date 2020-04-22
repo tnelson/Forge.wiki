@@ -15,3 +15,5 @@ Other minor differences may exist as language features are added.
 The evaluator can also be given commands like `--version` (`-v`) to show the version of Forge being used or `--help` (`-h`) to show the file being run.
 
 ### Projection
+
+### Styling
