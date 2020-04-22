@@ -1,4 +1,3 @@
-## Running your Spec
 There are two primary ways of running your spec. You can either as Forge to show you instances that satisfy a predicate you wrote with the [run](#run) command, or ask Forge to look for counterexamples to a predicate you wrote with the [check](#check) command.
 
 ### Run
