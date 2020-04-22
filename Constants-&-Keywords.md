@@ -7,4 +7,3 @@ Forge has a few constants that it provides:
 
 ## Keywords
 The following is a list of keywords in Forge that may not be used as names for relations, sigs, predicates, and runs.
- -
