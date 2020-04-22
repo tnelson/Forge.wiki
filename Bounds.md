@@ -1,4 +1,3 @@
-## Bounds
 Forge is a _bounded_ model finder, meaning it can only look for instances up to a certain bound. You can specify bounds in two seperate ways in Forge: using [numeric bounds](#numeric-bounds) or [instance bounds](#instance-bounds).
 
 ### Numeric bounds
