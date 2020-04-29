@@ -96,3 +96,37 @@ See the [[Instance Documentation|Instances#strategies]] for more strategy option
 - `plinear` : the default option, which enables linear traces of varying lengths
 - `linear` : linear traces of an exact length (the upper bound on the number of states)
 - `default` : use this to define your own transition relation
+
+## More Detail
+
+Any spec that uses traces gets enriched with a sig:
+
+```alloy
+sig TraceBase {
+    init: set S,
+    tran: set S->S,
+    term: set S
+}
+```
+
+A command like `trace<|S, S_init, S_tran, S_term|> T: plinear {}` expands to:
+
+```alloy
+one sig T extends TraceBase {}
+facts[T] T_pred {
+    some tran => {
+        S    = tran.S+S.tran
+        init = tran.S-S.tran
+        term = S.tran-tran.S
+    } else {
+        lone   S
+        init = S
+        term = S
+    }
+    all s: init          | S_init[s]
+    all s: S, s': s.tran | S_tran[s, s']
+    all s: term          | S_term[s]
+}
+pred T_fact { all t:T | T_pred[t] }
+inst T_inst { tran is plinear }
+```
