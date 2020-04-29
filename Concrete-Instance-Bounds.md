@@ -32,8 +32,12 @@ Here are some example bounds formulas:
     - ex: `A = Alice+Alex+Adam` : any atom names can be given to sigs :)
     - ex: `r = Alice->A - iden` : the RHS is given to the evaluator, but names must be already be defined
     - ex: `g = Node0->sing[2]->Node1` : use sing[-] to refer to int atoms
+- `A in ...` : specify upper bounds on a relation (use `ni` for lower bounds)
+- `r.A0 = ...` : constraint a relation focused on a single atom
 - `r is tree` : use bounds-based [symmetry breaking](#symmetry-breaking) to make sure `r` is a tree
 - `~r is tree` : use (co tree) symmetry breaker
+
+Note that the semantics of comparison commands using `=`, `in`, or `ni` are asymmetrical. The RHS can be any expression but must evaluate to an exact relation, so any sigs/relations it mentions must be exactly specified. The LHS can only be a sig/relation name, possibly joined with an atom name.
 
 ## Symmetry-Breaking
 
