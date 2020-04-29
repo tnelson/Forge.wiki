@@ -39,6 +39,8 @@ Here are some example bounds formulas:
 
 Note that the semantics of comparison commands using `=`, `in`, or `ni` are asymmetrical. The RHS can be any expression but must evaluate to an exact relation, so any sigs/relations it mentions must be exactly specified. The LHS can only be a sig/relation name, possibly joined with an atom name.
 
+Also note that a sig can't be defined until all of it's sub-sigs are defined. This helps avoid ambiguity for Forge.
+
 ## Symmetry-Breaking
 
 Forge allows certain common formulas to represented using bounds for extra efficiency. This can also prevent Forge from displaying multiple effectively identical instances, which is called symmetry breaking. For example, a linear order `tran` on a large set of states creates a large matrix of variables, which is overkill. We can instead say `tran is linear` to tell Forge to hardcode a specific order on states, and completely avoid these variables. Most strategies don't exactly specify bounds, but since SAT-solving is NP-hard, decreasing the number of variables by even a small amount can be valuable. A list of available strategies can be found [here](#strategies). 
