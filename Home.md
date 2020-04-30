@@ -4,7 +4,7 @@ Links are currently broken - will fix soon.
 ## Table of Contents
  - [[Installation|Installation]]
  - [[Sigs|Sigs]]
- - [Constraint operators|Constraints]]
+ - [[Constraint operators|Constraints]]
    - [[Logical operators|Constraints#Logical operators]]
    - [[Relational operators|Constraints#relational-operators]]
    - [[Quantifiers|Constraints#quantifiers]]
