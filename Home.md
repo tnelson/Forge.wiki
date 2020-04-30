@@ -2,19 +2,19 @@ Welcome to the Forge documentation! Forge is a language similar to Alloy that <f
 
 Links are currently broken - will fix soon.
 ## Table of Contents
- - [Installation](#installation)
- - [Sigs](#sigs)
- - Operators
-   - [Logical operators](#logical-operators)
-   - [Relational operators](#relational-operators)
-   - [Quantifiers](#quantifiers)
- - [State transition](#state-transition)
+ - [[Installation|Installation]]
+ - [[Sigs|Sigs]]
+ - [Constraint operators|Constraints]]
+   - [[Logical operators|Constraints#Logical operators]]
+   - [[Relational operators|Constraints#relational-operators]]
+   - [[Quantifiers|Constraints#quantifiers]]
+ - [[State-transition|https://github.com/cemcutting/Forge/wiki/State-&-Transition-Traces]]
  - Built-in sets & constants
-   - [Constants](#constants)
-   - [Integers](#integers)
+   - [[Constants|https://github.com/cemcutting/Forge/wiki/Constants-&-Keywords]]
+   - [[Integers|Integers]]
  - Running your model
-   - [Running your spec](#running-your-spec)
-   - [Bounds](#bounds)
-   - [Testing your spec](#testing-your-spec)
-   - [Sterling visualizer](#sterling-visualizer)
+   - [[Running your spec|Running]]
+   - [[Bounds|Bounds]] (and [[instance bounds|Concrete Instance Bounds]])
+   - [[Testing your spec|Testing]]
+   - [[Sterling visualizer|Sterling Visualizer]]
 
