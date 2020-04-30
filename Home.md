@@ -1,6 +1,5 @@
-Welcome to the Forge documentation! Forge is a language similar to Alloy that <fill in rest>
+Welcome to the Forge documentation! Forge is a language similar to Alloy that... something something.
 
-Links are currently broken - will fix soon.
 ## Table of Contents
  - [[Installation|Installation]]
  - [[Sigs|Sigs]]
