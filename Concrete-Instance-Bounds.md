@@ -36,6 +36,7 @@ Here are some example bounds formulas:
 - `r.A0 = ...` : constraint a relation focused on a single atom
 - `r is tree` : use bounds-based [symmetry breaking](#symmetry-breaking) to make sure `r` is a tree
 - `~r is tree` : use (co tree) symmetry breaker
+- `Int[5]` : set the bitwidth for Ints to 5
 
 Note that the semantics of comparison commands using `=`, `in`, or `ni` are asymmetrical. The RHS can be any expression but must evaluate to an exact relation, so any sigs/relations it mentions must be exactly specified. The LHS can only be a sig/relation name, possibly joined with an atom name.
 
