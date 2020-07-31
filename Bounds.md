@@ -31,4 +31,4 @@ check <pred> for myAtomWorld
 ```
 See the [run](#running-your-spec) section for more information on how to write run and check statements.
 
-See the [[Instance Documentation|Instances]] for more information about writing instances.
+See the [[Instance Documentation|Concrete-Instance-Bounds]] for more information about writing instances.
