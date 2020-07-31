@@ -5,4 +5,4 @@ To install Forge from DrRacket, you can go to _File > Install Package_. Type _fo
 raco pkg install forge
 ```
 
-Note that you will also need Java 8 or greater to run Forge.
+Note that you will also need [Java 8](https://www.oracle.com/java/technologies/javase-downloads.html) or greater to run Forge.
