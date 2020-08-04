@@ -8,7 +8,7 @@ The run command can be used in a few different ways, show below:
 ```
 Note that the run-name is optional to provide, but is helpful to distinguish what different run commands are showing.
 
-When using the run command, Forge will display possible worlds (instances) where the predicates or expressions you specified evaluate to true, within the given bounds. Instances are displayed in [Sterling](#sterling-visualizer). If no such instances are found, "UNSAT" is displayed.
+When using the run command, Forge will display possible worlds (instances) where the predicates or expressions you specified evaluate to true, within the given bounds. Instances are displayed in [Sterling](https://github.com/tnelson/Forge/wiki/Sterling-Visualizer) If no such instances are found, "UNSAT" is displayed.
 
 When no more satisfying instances can be found, Sterling displays "No more instances found".
 
