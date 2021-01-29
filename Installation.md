@@ -1,4 +1,4 @@
-To run Forge, you will need to have DrRacket version 7.9.  or greater. You can download it [here](https://download.racket-lang.org/all-versions.html); make sure you pick 7.9, even after 7.10 is released.
+To run Forge, you will need to have DrRacket version 7.9. You can download it [here](https://download.racket-lang.org/all-versions.html); make sure you pick 7.9, even after 7.10 is released.
 
 To install Forge from DrRacket, you can go to _File > Install Package_. Type _forge_ as the package name and choose **Install** (if it's already installed, it'll be an **Update** button, which it's good to do regularly as we will be pushing new features/content throughout the semester). Alternatively, from the command line, run
 ```bash
