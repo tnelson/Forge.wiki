@@ -7,7 +7,7 @@ Welcome to the Forge documentation! Forge is a language similar to Alloy that...
    - [[Logical operators|Constraints#Logical operators]]
    - [[Relational operators|Constraints#relational-operators]]
    - [[Quantifiers|Constraints#quantifiers]]
- - [[State-transition|https://github.com/cemcutting/Forge/wiki/State-&-Transition-Traces]]
+ <!--- - [[State-transition|https://github.com/cemcutting/Forge/wiki/State-&-Transition-Traces]] --->
  - Built-in sets & constants
    - [[Constants|https://github.com/cemcutting/Forge/wiki/Constants-&-Keywords]]
    - [[Integers|Integers]]
