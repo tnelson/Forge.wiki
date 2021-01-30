@@ -36,6 +36,9 @@ run {} for 5 Cat, exactly 2 ActorCat, 2 ProgrammerCat
 ```
 we expect to get instances with up to 5 Cats total, where 2 of them will always be ActorCats and 0-2 will be ProgrammerCats.
 
+Note for Alloy users: Forge does not currently support `in` subset sigs; instead, you should create a helper sig with a field to 
+emulate the subset. If you are unable to do this, please contact the Forge team.
+
 ### Bounds on sigs
 You can set some bounds on sigs immediately when defining them by doing the following:
 ```alloy
