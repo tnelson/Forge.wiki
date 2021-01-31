@@ -13,6 +13,7 @@ Welcome to the Forge documentation! Forge is a language similar to Alloy that...
    - [[Integers|Integers]]
  - Running your model
    - [[Running your spec|Running]]
+   - [[Forge Options|Options]]
    - [[Bounds|Bounds]] (and [[instance bounds|Concrete Instance Bounds]])
    - [[Testing your spec|Testing]]
    - [[Sterling visualizer|Sterling Visualizer]]
