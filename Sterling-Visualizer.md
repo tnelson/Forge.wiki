@@ -14,6 +14,6 @@ Other minor differences may exist as language features are added.
 
 The evaluator can also be given commands like `--version` (`-v`) to show the version of Forge being used or `--help` (`-h`) to show the file being run.
 
-### Projection
+### Custom Visualizations: Script View
 
-### Styling
+You can find documentation on the Alloy visualization library, which you use to write scripts in Sterling, [here][https://alloy-js.github.io/alloy-ts/]. A basic example, to help you get started, can be found [here][http://cs.brown.edu/courses/csci1710/pages/notes/js/feb8.js]. A more advanced example, involving "visualizing" music, is [here][https://github.com/miasantomauro/mia-isp-spring-2021/tree/main/musical%20scales].
