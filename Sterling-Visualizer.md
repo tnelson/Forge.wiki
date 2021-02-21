@@ -16,4 +16,4 @@ The evaluator can also be given commands like `--version` (`-v`) to show the ver
 
 ### Custom Visualizations: Script View
 
-You can find documentation on the Alloy visualization library, which you use to write scripts in Sterling, [here][https://alloy-js.github.io/alloy-ts/]. A basic example, to help you get started, can be found [here][http://cs.brown.edu/courses/csci1710/pages/notes/js/feb8.js]. A more advanced example, involving "visualizing" music, is [here][https://github.com/miasantomauro/mia-isp-spring-2021/tree/main/musical%20scales].
+You can find documentation on the Alloy visualization library, which you use to write scripts in Sterling, [here](https://alloy-js.github.io/alloy-ts/). A basic example, to help you get started, can be found [here](http://cs.brown.edu/courses/csci1710/pages/notes/js/feb8.js). A more advanced example, involving "visualizing" music, is [here](https://github.com/miasantomauro/mia-isp-spring-2021/tree/main/musical%20scales).
