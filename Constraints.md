@@ -58,3 +58,7 @@ There are also the following operators that evaluate to another expr:
 
  Note for Alloy users: Forge does not currently support the `<:`, `:>`, or `++` operators;
   if your models require them, please contact the Forge team.
+
+## Temporal operators
+
+For more information on temporal operators, which are handled if `option problem_type temporal` is given to Forge, see [Electrum Mode](Electrum.md). We maintain these on a separate page because the meaning of constraints differs in Electrum mode: Forge will **require** a solution to be a lasso trace. 
