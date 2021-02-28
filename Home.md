@@ -7,8 +7,7 @@ Welcome to the Forge documentation! Forge is a language similar to Alloy that...
    - [[Logical operators|Constraints#Logical operators]]
    - [[Relational operators|Constraints#relational-operators]]
    - [[Quantifiers|Constraints#quantifiers]]
- <!--- - [[State-transition|https://github.com/cemcutting/Forge/wiki/State-&-Transition-Traces]] --->
-  - [[Temporal Operators: Electrum Mode|Electrum]]
+   - [[Temporal Operators (Electrum Mode)|Electrum]]
  - Built-in sets & constants
    - [[Constants|https://github.com/cemcutting/Forge/wiki/Constants-&-Keywords]]
    - [[Integers|Integers]]
@@ -19,3 +18,4 @@ Welcome to the Forge documentation! Forge is a language similar to Alloy that...
    - [[Testing your spec|Testing]]
    - [[Sterling visualizer (including custom scripts)|Sterling Visualizer]]
 
+<!--- - [[State-transition|https://github.com/cemcutting/Forge/wiki/State-&-Transition-Traces]] --->

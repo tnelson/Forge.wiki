@@ -29,6 +29,8 @@ Electrum mode adds a number of formula operators, corresponding to those present
 
 - `<fmla-a> until <fmla-b>` is true in a state `i` if and only if: `fmla-b` holds in some state `j>=i` and `fmla-a` holds in all states `k` where `i <= k < j`. Note that the obligation to see `fmla-a` ceases in the state where `fmla-b` holds.
 
+A natural question to ask is: what happens if `fmla-b` holds at multiple points in the future? However, this turns out not to matter: the definition says that the `until` formula is true in the current state if `fmla-b` holds at **some** point in the future (and `fmla-a` holds until then). 
+
 - `<fmla-a> releases <fmla-b>` is true in a state `i` if and only if: `fmla-a` holds in some state `j>=i` and `fmla-b` holds in all states `k` where `i <= k <= j`, or `fmla-a` never occurs in a later state and `fmla-b` holds forever after. Note that the intuitive role of the two formulas is reversed between `until` and `releases`, and that, unlike `until`, the obligation extends to the state where `fmla-a` holds. 
 
 ### Past-time LTL Operators
