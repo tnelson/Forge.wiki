@@ -8,8 +8,8 @@ In temporal mode, and when the trace found is of length greater than 1, Sterling
 
 - You can advance back and forth through the trace by using the arrow buttons in the edge styling panel. Next to these buttons, Sterling will say which state the lasso loops back to. For instance, "Loop: 1" would mean that the lasso loops back to the second state (states are 0-indexed).
 - Rather than one "Next" button, you'll see two: one labeled "Next" and the other "Next Config". 
--- The "Next Config" button will ask the solver for a new trace that *varies the non-variable relations* of your model. If all your relations are variable, or if other constraints prevent a different non-variable subset of the instance from satisfying your run, this button will lead to a no-more-instances screen. 
--- The "Next" button will ask the solver for a new trace that *holds the non-variable relations constant*. If there are no other traces possible without changing the non-variable relations, this button will lead to a no-more-instances screen.
+    - The "Next Config" button will ask the solver for a new trace that *varies the non-variable relations* of your model. If all your relations are variable, or if other constraints prevent a different non-variable subset of the instance from satisfying your run, this button will lead to a no-more-instances screen. 
+    - The "Next" button will ask the solver for a new trace that *holds the non-variable relations constant*. If there are no other traces possible without changing the non-variable relations, this button will lead to a no-more-instances screen.
 
 
 ### Evaluator
