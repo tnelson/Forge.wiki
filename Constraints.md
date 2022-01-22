@@ -56,7 +56,32 @@ Sometimes, it might be useful to try to quantify over all pairs of elements in `
 * `some disj x, y : A | ...`  (adds an implicit `x != y and ...`); and
 * `all disj x, y : A | ...` (adds an implicit `x != y implies ...`)
 
-## Relational expressions
+## Predicates
+
+If you have a set of constraints that you use often, or that you'd like to give a name to, you can define a _predicate_ using the `pred` keyword: 
+
+```
+pred <pred-name> {
+   <fmla-1>
+   <fmla-2>
+   ...
+   <fmla-n>
+}
+```
+
+Newlines between formulas in a `pred` will be combined implicitly with `and`s, helping keep your predicates uncluttered. Predicates can also be defined with arguments, which will be evaluated via substitution. For instance, in a family-tree model, you could create:
+
+```
+pred parentOrChildOf[p1, p2: Person] {
+  p2 = p1.parent1 or
+  p2 = p1.parent2 or
+  p1 = p2.parent1 or
+  p1 = p2.parent1
+}
+```
+and then write something like `some p : Person | parentOrChildOf[Tim, p]`. Predicates may be used like this anywhere a formula can appear. 
+
+## Relational Expressions
 
 There are also the following operators that produce expressions, not formulas:
  - `<expr-a> + <expr-b>`: returns the **union** of the two exprs i.e. all elements in either of the two exprs;
@@ -79,6 +104,26 @@ $${(a_1, ..., a_{N-1}, b_2, ..., b_M) | \;\exists x\; | (a_1, ..., a_{N-1}, x) \
 #### Note for Alloy Users
  Forge does not currently support the Alloy operators `<:`, `:>`, or `++`;
   if your models require them, please contact the Forge team.
+
+## Functions
+
+In the same way that predicates define reusable constraints, _functions_ define reusable expressions. Define functions with the `fun` keyword:
+
+```
+fun <fun-name>[<args>]: <result-type> {
+   <expr>
+}
+```
+
+As with predicates, arguments will be evaluated via substitution. For example:
+
+```
+fun inLawA[p: Person]: one Person {
+  p.spouse.parent1
+}
+```
+
+Functions may be used anywhere expressions can appear.
 
 ## Temporal operators
 
