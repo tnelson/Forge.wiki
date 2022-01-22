@@ -60,7 +60,7 @@ Sometimes, it might be useful to try to quantify over all pairs of elements in `
 
 If you have a set of constraints that you use often, or that you'd like to give a name to, you can define a _predicate_ using the `pred` keyword: 
 
-```
+```alloy
 pred <pred-name> {
    <fmla-1>
    <fmla-2>
@@ -71,7 +71,7 @@ pred <pred-name> {
 
 Newlines between formulas in a `pred` will be combined implicitly with `and`s, helping keep your predicates uncluttered. Predicates can also be defined with arguments, which will be evaluated via substitution. For instance, in a family-tree model, you could create:
 
-```
+```alloy
 pred parentOrChildOf[p1, p2: Person] {
   p2 = p1.parent1 or
   p2 = p1.parent2 or
@@ -109,7 +109,7 @@ $${(a_1, ..., a_{N-1}, b_2, ..., b_M) | \;\exists x\; | (a_1, ..., a_{N-1}, x) \
 
 In the same way that predicates define reusable constraints, _functions_ define reusable expressions. Define functions with the `fun` keyword:
 
-```
+```alloy
 fun <fun-name>[<args>]: <result-type> {
    <expr>
 }
@@ -117,7 +117,7 @@ fun <fun-name>[<args>]: <result-type> {
 
 As with predicates, arguments will be evaluated via substitution. For example:
 
-```
+```alloy
 fun inLawA[p: Person]: one Person {
   p.spouse.parent1
 }
