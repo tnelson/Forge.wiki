@@ -38,7 +38,7 @@ Forge also provides 3 additional quantifiers, which encode somewhat richer const
  - `lone <x>: <expr> | { <fmla> }`: true when `<fmla>` is true for zero or one elements in `<expr>`
  - `one <x>: <expr> | { <fmla> }`: true when `<fmla>` is true for exactly one element in `<expr>`
  
-But the above 3 quantifiers (`no`, `lone`, and `one`) should be used carefully. Because they invisibly encode extra constraints, they do not commute the same way `some` and `all` quantifiers do. E.g., `some x : A | some y : B | myPred[x,y]` is always equivalent to `some x : A | some y : B | myPred[x,y]`, but `one x : A | one y : B | myPred[x,y]` is **NOT** always equivalent to `one y : A | one x : B | myPred[x,y]`. 
+But the above 3 quantifiers (`no`, `lone`, and `one`) should be used carefully. Because they invisibly encode extra constraints, they do not commute the same way `some` and `all` quantifiers do. E.g., `some x : A | some y : A | myPred[x,y]` is always equivalent to `some y : A | some x : A | myPred[x,y]`, but `one x : A | one y : A | myPred[x,y]` is **NOT** always equivalent to `one y : A | one x : A | myPred[x,y]`. (Why not? Try it out in Forge!)
 
 If you want to quantify over several variables, you can also do the following:
   - `some <x>: <expr-a>, <y>: <expr-b> | { <fmla> }`;
