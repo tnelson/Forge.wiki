@@ -21,8 +21,8 @@ Electrum mode adds one relational operator: priming (`'`). Any relational expres
 
 Electrum mode adds a number of formula operators, corresponding to those present in Linear Temporal Logic (LTL) and Past-Time Linear Temporal Logic. 
 
- - `after <fmla>` is true in a state `i` if and only if: `fmla` holds in state `i+1`.
- - `always <fmla>` is true in a state `i` if and only if: `fmla` holds in every state `>=i`.
+- `next_state <fmla>` is true in a state `i` if and only if: `fmla` holds in state `i+1`.
+- `always <fmla>` is true in a state `i` if and only if: `fmla` holds in every state `>=i`.
 - `eventually <fmla>` is true in a state `i` if and only if: `fmla` holds in some state `>=i`.
 
 ### Standard LTL Operators
@@ -35,7 +35,10 @@ A natural question to ask is: what happens if `fmla-b` holds at multiple points 
 
 ### Past-time LTL Operators
 
-- `before <fmla>` is true in a state `i` if and only if: `fmla` holds in state `i-1`. `before <fmla>` is canonically false if `i=0`, since there is no prior state. 
+- `prev_state <fmla>` is true in a state `i` if and only if: `fmla` holds in state `i-1`. `prev_state <fmla>` is canonically false if `i=0`, since there is no prior state. 
  - `historically <fmla>` is true in a state `i` if and only if: `fmla` holds in every state `<=i`.
 - `once <fmla>` is true in a state `i` if and only if: `fmla` holds in some state `<=i`.
 
+## Historical Note for Alloy Users
+
+Alloy 6 and Electrum use the keywords `after` and `before` where Forge uses `next_state` and `prev_state`. We changed Forge to use these (admittedly more verbose) keywords in the hopes they are more clear; e.g. `after` does not communicate the same sense of immediacy as `next_state` does.  
