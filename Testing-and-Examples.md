@@ -20,7 +20,9 @@ example diagonalPasses is {some brd: Board | winningDiag[brd, X] } for {
 }
 ```
 The block within the second pair of braces must always be a concrete instance. That is, a series of assignments
-for each sig and field to some set of tuples, defined over object names. Object names must be preceded by a backquote; this reinforces the idea that they are objects in a specific instance, rather than names in the model.
+for each sig and field to some set of tuples, defined over object names. Object names must be preceded by a backquote; this reinforces the idea that they are objects in a specific instance, rather than names in the model. 
+
+*Don't* try to assign to the same field twice. If you want a field to contain multiple entries, use `+` instead. Remember that `=` in the context of an instance is _assignment_, not a constraint, and that most constraints won't work inside an instance.
 
 Sig names may be used in place of objects only if the block has previously defined the value of the sig exactly, allowing straightforward substitution.
 
