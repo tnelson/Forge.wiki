@@ -1,5 +1,5 @@
 Forge is a lightweight modeling language, similar to [Alloy](https://alloytools.org), that has been designed for *teaching* modeling and lightweight formal methods. It comprises three sublanguages or modes:
-- Frglet (`#lang forge/bsl`), a core language for modeling using object-oriented intuitions;
+- Froglet (`#lang forge/bsl`), a core language for modeling using object-oriented intuitions;
 - Forge (`#lang forge`), an extension of Frglet to include relations and relational operators;
 - Temporal Forge, an extension of Forge to include linear-temporal operators (akin to Alloy 6 or [Electrum](https://github.com/haslab/Electrum)).
 
