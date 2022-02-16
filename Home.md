@@ -21,6 +21,6 @@ Students progress through this language hierarchy as new concepts are introduced
  - Running 
    - [[Running Your Model|Running]]
    - [[Visualizing Instances (including custom scripts)|Sterling Visualizer]]
-   - [[Testing Your Model|Testing]]
+   - [[Testing Your Model (Tests and Examples)|Testing]]
    - [[Forge Options|Options]]
    - [[Details on Bounds|Bounds]] (and [[Instance Bounds|Concrete Instance Bounds]])      
