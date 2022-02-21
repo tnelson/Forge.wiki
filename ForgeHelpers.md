@@ -23,8 +23,8 @@ The following helpers are also available, but should only be used when `f` is a 
 
 #### Sequence Helper Functions:
 
-* `first[f]`: returns the first element of `f`, i.e. `f[0]`.
-* `last[f]`: returns the last element of `f`.
+* `seqFirst[f]`: returns the first element of `f`, i.e. `f[0]`.
+* `seqLast[f]`: returns the last element of `f`.
 * `indsOf[f, e]`: returns all the indices of `e` in `f`.
 * `idxOf[f, e]`: returns the first index of `e` in `f`.
 * `lastIdxOf[f, e]`: returns the last index of `e` in `f`.
