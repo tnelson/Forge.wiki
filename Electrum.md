@@ -41,4 +41,4 @@ A natural question to ask is: what happens if `fmla-b` holds at multiple points 
 
 ## Historical Note for Alloy Users
 
-Alloy 6 and Electrum use the keywords `after` and `before` where Forge uses `next_state` and `prev_state`. We changed Forge to use these (admittedly more verbose) keywords in the hopes they are more clear; e.g. `after` does not communicate the same sense of immediacy as `next_state` does.  
+Alloy 6 and Electrum use the keywords `after` and `before` where Forge uses `next_state` and `prev_state`. We changed Forge to use these (admittedly more verbose) keywords in the hopes they are more clear. For example, `after` sounds like it could be a binary operator; in English, we might say "turn left after 3 stops". Also, `next_state` is definitely a formula about the following state whereas `after` does not communicate the same sense of immediacy.
