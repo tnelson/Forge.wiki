@@ -125,6 +125,22 @@ fun inLawA[p: Person]: one Person {
 
 Functions may be used anywhere expressions can appear.
 
+## Let-expressions
+
+You can bind an expression to an identifier locally by using a `let` form:
+
+```
+let <id> = <expression> | 
+  <formula>
+```
+
+This is useful to avoid coat bloat due to re-use. E.g., if `s` is a state:
+
+```
+let s2 = Traces.nextState[s] | 
+  canTransition[s, s2]
+```
+
 ## Temporal operators
 
 For more information on temporal operators, which are only handled if `option problem_type temporal` is given to Forge, see [Electrum Mode](Electrum.md). We maintain these on a separate page because the meaning of constraints can differ in Electrum mode. Concretely, in Electrum mode Forge will **only** find instances that form a lasso trace.
