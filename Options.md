@@ -25,6 +25,7 @@ case 3 : return Level.INFO;
 case 4 : return Level.FINE;
 case 5 : return Level.FINER;
 case 6 : return Level.FINEST;
+default : return Level.ALL;
 ```
 
 `sterling_port`: sets the port used by the Racket web-server that Sterling connects to. The default picks an unused ephemeral port.
