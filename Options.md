@@ -28,6 +28,8 @@ case 6 : return Level.FINEST;
 default : return Level.ALL;
 ```
 
+`run_sterling`: decides whether to use the Sterling visualizer. Default is `on`. To disable, give `off`.
+
 `sterling_port`: sets the port used by the Racket web-server that Sterling connects to. The default picks an unused ephemeral port.
 
 (Some other undocumented options will be discussed later in class, at which point they'll be added.)
